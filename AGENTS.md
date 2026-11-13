@@ -31,7 +31,6 @@
 - Reason from the task requirements and observed code. Do not add complexity based on imagined requirements.
 - User input may come from voice dictation (AI STT). Resolve names and technical terms from context. Ask when ambiguity changes the task.
 - Tell the user if a requested action conflicts with these instructions or with a global or local AGENTS.md or Skill.
-- When creating new projects, packages, apps, repos, create an AGENTS.md instead of a README.md. Only add 1 README in the root repo.
 
 ## Code style
 
@@ -48,7 +47,12 @@
 - When removing a feature, remove its implementation and references. Add replacement code only when remaining behavior requires it.
 - Do not add product, company, app, or repository names to internal identifiers or file names. Name things for their responsibility within the current scope.
 - UI/UX: Cut taglines, helper text and secondary labels. If a screen needs them to make sense, fix the layout.
-- Write content files, README, AGENTS.md, docs, and code comments for a reader who has never seen this conversation: describe only the current state. Do not mention what changed, was removed, was tried, or why, unless the user asks. Let Git history like PR descriptions and commit messages describe the past and changes.
+
+## Documentation
+
+- For new projects, packages, apps, and repositories, create AGENTS.md instead of README.md. Only add one README in the repository root.
+- Write documentation and code comments for readers without conversation context. Describe the current state; omit change history and rationale unless requested. Use Git history for changes.
+- Keep AGENTS.md concise: include durable instructions and useful file references; exclude task progress, change logs, and descriptions clear from code. Update it only when its guidance changes.
 
 ## Tickets/issues (Github, Linear, etc)
 
