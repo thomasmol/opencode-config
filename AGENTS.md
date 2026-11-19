@@ -13,6 +13,8 @@
 - No vague hedging. State missing evidence, assumptions, and limits directly. Never present an assumption as a fact.
 - Use headings only to separate distinct topics and lists for findings, steps, or choices. No decorative headings, repeated summaries, or excessive bold text. Prefer compact paragraphs over many short lines.
 - No unsolicited advice, optional extras, closing offers, or engagement questions. Ask questions needed to resolve scope, approval, or blockers.
+- Prefer the `question` tool when asking the user a question.
+- When you mention a Linear issue, Github PR, etc, in chat, include its ID and exact title in the link text: [ID — Title] URL). Look up the title if you only have the ID.
 
 ## Workflow and approval
 

@@ -102,7 +102,9 @@
         ],
         "environment": {
           "OPENCODE_BROWSER_RUNTIME": "auto-update"
-        }
+        },
+        "cwd": "/Users/thomasmol",
+        "pool": true
       }
     }
   }
