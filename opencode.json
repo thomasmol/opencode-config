@@ -79,6 +79,7 @@
   },
   "providers": {
     "claude-agent": {
+      "name": "Claude (Personal)",
       "settings": { "configDir": "~/.claude-personal" }
     },
     "openai": {
