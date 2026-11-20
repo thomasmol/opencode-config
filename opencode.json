@@ -78,6 +78,9 @@
     }
   },
   "providers": {
+    "claude-agent": {
+      "settings": { "configDir": "~/.claude-personal" }
+    },
     "openai": {
       "settings": { "compaction": { "type": "native" } }
     }
