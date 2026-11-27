@@ -1,6 +1,7 @@
 {
   "theme": {
-    "name": "system"
+    "name": "system",
+    "mode": "system"
   },
   "scroll": {
     "speed": 2,
@@ -19,5 +20,8 @@
     "thinking": "show",
     "grouping": "auto"
   },
-  "animations": true
+  "animations": true,
+  "terminal": {
+    "title": true
+  }
 }

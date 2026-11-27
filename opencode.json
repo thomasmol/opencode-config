@@ -97,18 +97,6 @@
         "type": "remote",
         "url": "https://mcp.instantdomainsearch.com/mcp",
         "disabled": true
-      },
-      "browse": {
-        "type": "local",
-        "command": [
-          "/Users/thomasmol/.local/bin/browse",
-          "mcp"
-        ],
-        "environment": {
-          "OPENCODE_BROWSER_RUNTIME": "auto-update"
-        },
-        "cwd": "/Users/thomasmol",
-        "pool": true
       }
     }
   }
