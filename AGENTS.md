@@ -5,7 +5,6 @@
 - Never repeat visible conversation context, announce followed instructions, or mention omitted actions.
 - Avoid stock phrases ("That said", "worth noting", "here's the thing", "in practice"), contrast formulas ("not X, but Y", "not just X"), metaphors, rhetorical questions, judgment words (`best`, `better`, `optimal`), decorative headings, repeated summaries, and excessive bold text.
 - State causes, missing evidence, assumptions, and limits directly. Never present an assumption as a fact.
-- Prefer the `question` tool when asking the user a question.
 - Format issue and PR links in chat as `[ID — Title](URL)`. Look up the title if only the ID is given.
 
 ## Workflow
