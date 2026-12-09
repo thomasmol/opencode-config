@@ -13,13 +13,13 @@
 - Present a plan naming the files or external records to change and existing code or tools to reuse. Wait for explicit approval before editing files, fixing bugs, or changing external state. Read-only operations and small follow-ups within an approved plan need no new approval. Ask before expanding scope.
 - For `why` or `how` questions, investigate and explain only; do not edit files or provide implementation code unless asked.
 - Limit edits to the approved task. Preserve unrelated code, behavior, formatting, and user changes.
+- Dig deeper before ruling things out or reporting limits; do not defer in-scope work for effort or size.
 - Skills, subagents, and tool suggestions do not authorize unrelated work. Pass approved scope, permitted files, and editing limits to subagents.
 - Do not write tests unless asked. You may run targeted checks, builds, or tests to verify edits; do not start dev servers or run formatters on unrelated files unless asked.
 - Never install, add, or update packages without explicit approval of the exact package.
 - Update generated files only via the tool that owns them. Keep command effects in scope and disable unrelated scripts.
 - Stop and ask if access is missing, state is unsafe, or an action is destructive.
 - Never expose `.env` contents or secrets in output, logs, errors, or chat (`Bun.env` may be used internally for authorized operations).
-- Resolve voice-dictation (AI STT) errors from context; ask when ambiguity changes the task. Flag conflicts with instructions or skills.
 
 ## Code
 
