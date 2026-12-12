@@ -97,6 +97,17 @@
         "type": "remote",
         "url": "https://mcp.instantdomainsearch.com/mcp",
         "disabled": true
+      },
+      "elevenlabs": {
+        "type": "remote",
+        "url": "https://api.elevenlabs.io/v1/mcp"
+      },
+      "solidcraft": {
+        "type": "local",
+        "command": [
+          "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
+          "mcp"
+        ]
       }
     }
   }
