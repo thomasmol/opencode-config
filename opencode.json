@@ -103,17 +103,14 @@
         "url": "https://api.elevenlabs.io/v1/mcp",
         "disabled": true
       },
-      "blender": {
-        "type": "local",
-        "command": ["/Users/thomasmol/.local/bin/blender-mcp"],
-        "disabled": true
-      },
       "solidcraft": {
         "type": "local",
-        "command": [
-          "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
-          "mcp"
-        ],
+        "command": ["/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli", "mcp"],
+        "disabled": true
+      },
+      "baku (faster Blender MCP)": {
+        "type": "local",
+        "command": ["ba", "mcp", "--session", "main"],
         "disabled": true
       }
     }
