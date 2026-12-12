@@ -100,14 +100,21 @@
       },
       "elevenlabs": {
         "type": "remote",
-        "url": "https://api.elevenlabs.io/v1/mcp"
+        "url": "https://api.elevenlabs.io/v1/mcp",
+        "disabled": true
+      },
+      "blender": {
+        "type": "local",
+        "command": ["/Users/thomasmol/.local/bin/blender-mcp"],
+        "disabled": true
       },
       "solidcraft": {
         "type": "local",
         "command": [
           "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
           "mcp"
-        ]
+        ],
+        "disabled": true
       }
     }
   }
