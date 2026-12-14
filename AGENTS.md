@@ -5,6 +5,9 @@
 - Ask for approval again only for a genuinely new task or a destructive action.
 - For questions, investigate and answer directly. Make changes only when requested.
 - Preserve unrelated work. Never expose secrets or `.env` contents.
+- Never push to `main` unless instructed. Create branches with `git checkout main && git pull && git checkout -b <branch>`, then `git push -u origin <branch>`.
+- Never install any new software, dependencies, packages, libraries, apps without the explicit consent of the user and explaining why you need it.
+- When needing some 3rd party tool/lib/dep/package research what the latest best are
 
 ## Style
 
