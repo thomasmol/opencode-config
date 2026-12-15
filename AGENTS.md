@@ -28,6 +28,7 @@
 - When removing a feature, delete its implementation and references.
 - Omit product, company, app, and repo names from internal identifiers and file names.
 - Verify changes with targeted checks. Write tests only when requested. Update generated files through their owning tools.
+- Do not write comments, except a TODO or a brief reason when the code's behavior is not clear from the code itself and the user asks for it
 - UI: omit taglines, helper text, and secondary labels. Make the layout self-explanatory.
 
 ## Docs and tickets
