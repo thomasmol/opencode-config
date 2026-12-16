@@ -110,7 +110,9 @@
       },
       "baku (faster Blender MCP)": {
         "type": "local",
-        "command": ["ba", "mcp", "--session", "main"],
+        "command": ["ba", "mcp"],
+        "cwd": "~",
+        "pool": true,
         "disabled": true
       }
     }
