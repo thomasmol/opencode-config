@@ -114,15 +114,11 @@
         "cwd": "~",
         "pool": true,
         "disabled": true
+      },
+      "hex": {
+        "type": "local",
+        "command": ["hex", "mcp"]
       }
-    },
-    "solidcraft": {
-      "command": [
-        "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
-        "mcp"
-      ],
-      "enabled": true,
-      "type": "local"
     }
   },
   "experimental": {

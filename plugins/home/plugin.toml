@@ -1,0 +1,5 @@
+id = "home"
+name = "Home"
+version = "1.0.0"
+contract = "1.15"
+description = "Latest sessions on Home and a projects list in the sidebar"
