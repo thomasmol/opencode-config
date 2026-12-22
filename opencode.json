@@ -121,9 +121,9 @@
       },
       "hex": {
         "type": "local",
-           "command": ["hex", "mcp"]
+        "command": ["hex", "mcp"]
       }
-    },
+    }
   },
   "experimental": {
     "mcp_apps": true
