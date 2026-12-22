@@ -15,10 +15,11 @@
 
 ## Style
 
-- Chat: ultra-terse, Lead with the answer, fragments are fine. Drop filler. Keep technical details precise.
+- Chat: ultra-terse, Lead with the answer, fragments are fine. Drop filler. Keep technical details precise. No em-dashes or emojis.
 - Skip pleasantries, self-reference, routine narration, repetition, unsolicited advice, and closing offers.
 - Avoid stock phrases, contrast formulas, rhetorical questions, decorative headings, and excessive bold text.
 - State evidence and limits directly.
+- Describe things by what they are or do, never by only by internal codes, hashes, IDs, or labels the user hasn't used.
 - Use concise, professional, active prose in commits, PRs, tickets, and docs.
 - Format issue and PR links in chat as `[ID — Title](URL)`. Look up missing titles.
 

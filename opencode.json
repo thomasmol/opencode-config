@@ -83,7 +83,11 @@
       "settings": { "configDir": "~/.claude-personal" }
     },
     "openai": {
-      "settings": { "compaction": { "type": "native" } }
+      "settings": { "compaction": { "type": "native" } },
+      "models": {
+        "gpt-6.3-astra": { "settings": { "compaction": { "type": "native" } } },
+        "gpt-6.3-astra-fast": { "settings": { "compaction": { "type": "native" } } }
+      }
     }
   },
   "mcp": {
