@@ -112,7 +112,7 @@
         "command": ["/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli", "mcp"],
         "disabled": true
       },
-      "baku (faster Blender MCP)": {
+      "baku": {
         "type": "local",
         "command": ["ba", "mcp"],
         "cwd": "~",
@@ -121,9 +121,9 @@
       },
       "hex": {
         "type": "local",
-        "command": ["hex", "mcp"]
+           "command": ["hex", "mcp"]
       }
-    }
+    },
   },
   "experimental": {
     "mcp_apps": true
